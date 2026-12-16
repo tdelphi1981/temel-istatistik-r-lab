@@ -1,0 +1,11 @@
+               
+                duyarli orta direncli
+  E. coli            87   28       23
+  K. pneumoniae      38   18       40
+  S. aureus          29   19       18
+               
+                duyarli orta direncli Sum
+  E. coli            87   28       23 138
+  K. pneumoniae      38   18       40  96
+  S. aureus          29   19       18  66
+  Sum               154   65       81 300

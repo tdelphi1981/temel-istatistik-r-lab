@@ -1,0 +1,11 @@
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = kok_uzunlugu ~ genotip * tuz, data = kok)
+
+$genotip
+                diff         lwr       upr     p adj
+mutA-WT    0.9666667  -0.8914165  2.824750 0.4128993
+mutB-WT   -8.4000000 -10.2580832 -6.541917 0.0000000
+mutB-mutA -9.3666667 -11.2247499 -7.508583 0.0000000
+

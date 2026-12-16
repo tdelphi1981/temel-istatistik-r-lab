@@ -1,0 +1,12 @@
+  genotip  tuz tekrar kok_uzunlugu
+1      WT  0mM      1         37.7
+2      WT  0mM      2         40.7
+3      WT  0mM      3         36.8
+4      WT  0mM      4         38.2
+5      WT 50mM      1         34.2
+6      WT 50mM      2         31.2
+      
+       0mM 50mM 100mM
+  WT     4    4     4
+  mutA   4    4     4
+  mutB   4    4     4

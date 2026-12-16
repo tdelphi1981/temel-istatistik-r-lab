@@ -1,0 +1,5 @@
+ kontrol    dusuk     orta   yuksek 
+91.38333 86.81667 78.56667 67.73333 
+ kontrol    dusuk     orta   yuksek 
+5.619401 3.462610 3.870745 6.180183 
+[1] 81.125

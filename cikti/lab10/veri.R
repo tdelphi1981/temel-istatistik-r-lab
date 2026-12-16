@@ -1,0 +1,5 @@
+hucre <- read.csv("veri/lab10_canlilik.csv")
+# doz sütununu sıralı bir FAKTÖRE çeviriyoruz (yoksa alfabetik sıralanır)
+hucre$doz <- factor(hucre$doz, levels = c("kontrol", "dusuk", "orta", "yuksek"))
+head(hucre)
+table(hucre$doz)

@@ -1,0 +1,8 @@
+Uyarı: cannot compute exact p-value with ties 
+
+	Wilcoxon rank sum test with continuity correction
+
+data:  mirna by grup
+W = 72, p-value = 0.03041
+alternative hypothesis: true location shift is not equal to 0
+

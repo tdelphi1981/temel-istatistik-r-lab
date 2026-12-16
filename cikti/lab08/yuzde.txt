@@ -1,0 +1,5 @@
+               
+                duyarli orta direncli
+  E. coli          63.0 20.3     16.7
+  K. pneumoniae    39.6 18.8     41.7
+  S. aureus        43.9 28.8     27.3

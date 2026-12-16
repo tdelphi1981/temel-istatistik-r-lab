@@ -1,0 +1,11 @@
+[1] 0.6731859
+
+	Spearman's rank correlation rho
+
+data:  evre$evre and evre$ifade
+S = 222.23, p-value = 0.00426
+alternative hypothesis: true rho is not equal to 0
+sample estimates:
+      rho 
+0.6731859 
+

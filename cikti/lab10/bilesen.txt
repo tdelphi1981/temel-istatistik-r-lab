@@ -1,0 +1,2 @@
+ lab_arasi    lab_ici   lab_payi 
+19.2737083  6.1846667  0.7570675 

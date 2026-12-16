@@ -1,0 +1,14 @@
+arti eksi    n 
+   9    2   11 
+
+	Exact binomial test
+
+data:  arti and length(fark)
+number of successes = 9, number of trials = 11, p-value = 0.06543
+alternative hypothesis: true probability of success is not equal to 0.5
+95 percent confidence interval:
+ 0.4822441 0.9771688
+sample estimates:
+probability of success 
+             0.8181818 
+

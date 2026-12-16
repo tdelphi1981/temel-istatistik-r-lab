@@ -1,0 +1,9 @@
+Uyarı: cannot compute exact p-value with ties 
+Uyarı: cannot compute exact p-value with zeroes 
+
+	Wilcoxon signed rank test with continuity correction
+
+data:  il6$il6
+V = 61.5, p-value = 0.01275
+alternative hypothesis: true location is not equal to 4
+

@@ -1,0 +1,7 @@
+            Df Sum Sq Mean Sq F value   Pr(>F)    
+genotip      2  636.9   318.5   94.51 6.42e-13 ***
+tuz          2 1858.1   929.1  275.72  < 2e-16 ***
+genotip:tuz  4  384.4    96.1   28.52 2.41e-09 ***
+Residuals   27   91.0     3.4                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

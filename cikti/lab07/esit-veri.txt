@@ -1,0 +1,4 @@
+  normal    tumor 
+4.084000 5.486667 
+  normal    tumor 
+1.316571 0.926610 

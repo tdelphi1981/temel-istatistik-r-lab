@@ -1,0 +1,6 @@
+
+	Kruskal-Wallis rank sum test
+
+data:  bolluk by diyet
+Kruskal-Wallis chi-squared = 10.205, df = 2, p-value = 0.006082
+

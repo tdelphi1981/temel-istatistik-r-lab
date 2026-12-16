@@ -1,0 +1,16 @@
+        ilaca_yanit
+mutasyon evet hayir
+     var   18    12
+     yok    7    23
+
+	Pearson's Chi-squared test with Yates' continuity correction
+
+data:  yanit
+X-squared = 6.8571, df = 1, p-value = 0.008829
+
+
+	Pearson's Chi-squared test
+
+data:  yanit
+X-squared = 8.2971, df = 1, p-value = 0.003971
+

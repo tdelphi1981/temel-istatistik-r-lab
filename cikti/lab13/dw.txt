@@ -1,0 +1,2 @@
+               DW birinci_gecikme_r 
+        1.1735956         0.3848084 

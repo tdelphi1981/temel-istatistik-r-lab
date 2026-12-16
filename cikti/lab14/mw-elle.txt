@@ -1,0 +1,2 @@
+  R_hasta R_kontrol    toplam   kontrol         U 
+      127        63       190       190        72 

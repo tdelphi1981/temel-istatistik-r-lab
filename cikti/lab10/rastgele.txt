@@ -1,0 +1,7 @@
+   LabA    LabB    LabC    LabD    LabE 
+197.925 199.900 196.725 201.275 208.375 
+            Df Sum Sq Mean Sq F value   Pr(>F)    
+laboratuvar  4  333.1   83.28   13.46 7.46e-05 ***
+Residuals   15   92.8    6.18                     
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

@@ -1,0 +1,5 @@
+           HEDEF    TF metilasyon   yas
+HEDEF       1.00  0.82      -0.76 -0.06
+TF          0.82  1.00      -0.43  0.04
+metilasyon -0.76 -0.43       1.00  0.13
+yas        -0.06  0.04       0.13  1.00

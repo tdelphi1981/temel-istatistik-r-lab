@@ -1,0 +1,4 @@
+   Min. 1st Qu.  Median    Mean 3rd Qu.    Max. 
+  4.320   5.675   6.140   6.116   6.635   7.780 
+         n   ortalama         ss 
+15.0000000  6.1160000  0.9938511 

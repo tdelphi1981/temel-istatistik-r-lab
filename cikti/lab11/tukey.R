@@ -1,0 +1,1 @@
+TukeyHSD(model, which = "genotip")

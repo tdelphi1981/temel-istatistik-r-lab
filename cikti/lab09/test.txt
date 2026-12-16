@@ -1,0 +1,12 @@
+
+	Pearson's product-moment correlation
+
+data:  genler$TF and genler$HEDEF
+t = 10.993, df = 38, p-value = 2.304e-13
+alternative hypothesis: true correlation is not equal to 0
+95 percent confidence interval:
+ 0.7699035 0.9308239
+sample estimates:
+      cor 
+0.8722252 
+

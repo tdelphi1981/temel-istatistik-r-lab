@@ -1,0 +1,2 @@
+  (Intercept) konsantrasyon 
+  0.054000000   0.001114286 

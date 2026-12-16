@@ -1,0 +1,10 @@
+
+	Pearson's Chi-squared test
+
+data:  tablo2
+X-squared = 28.849, df = 2, p-value = 5.439e-07
+
+         
+             AA    AG    GG
+  hasta   -4.02  0.20  4.79
+  kontrol  4.02 -0.20 -4.79

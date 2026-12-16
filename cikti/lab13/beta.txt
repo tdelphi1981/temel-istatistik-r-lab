@@ -1,0 +1,2 @@
+(Intercept)          TF  metilasyon         yas 
+      0.000       0.608      -0.493      -0.018 

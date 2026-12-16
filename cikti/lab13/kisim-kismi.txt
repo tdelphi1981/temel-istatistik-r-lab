@@ -1,0 +1,2 @@
+ basit  kisim  kismi 
+-0.757 -0.439 -0.777 

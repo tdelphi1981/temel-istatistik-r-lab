@@ -1,0 +1,6 @@
+
+	Shapiro-Wilk normality test
+
+data:  il6$il6
+W = 0.6692, p-value = 0.0004324
+

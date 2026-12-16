@@ -1,0 +1,12 @@
+
+	Shapiro-Wilk normality test
+
+data:  residuals(model)
+W = 0.9297, p-value = 0.09601
+
+
+	Bartlett test of homogeneity of variances
+
+data:  canlilik by doz
+Bartlett's K-squared = 2.1094, df = 3, p-value = 0.55
+

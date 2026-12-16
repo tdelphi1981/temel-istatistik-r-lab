@@ -1,0 +1,3 @@
+0mM : genotipler arası fark için p = 0.0214 
+50mM : genotipler arası fark için p = 5.86e-05 
+100mM : genotipler arası fark için p = 4.9e-07 

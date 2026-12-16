@@ -1,0 +1,14 @@
+  Tukey multiple comparisons of means
+    95% family-wise confidence level
+
+Fit: aov(formula = canlilik ~ doz, data = hucre)
+
+$doz
+                     diff       lwr         upr     p adj
+dusuk-kontrol   -4.566667 -12.51390   3.3805652 0.3966144
+orta-kontrol   -12.816667 -20.76390  -4.8694348 0.0011202
+yuksek-kontrol -23.650000 -31.59723 -15.7027681 0.0000004
+orta-dusuk      -8.250000 -16.19723  -0.3027681 0.0401325
+yuksek-dusuk   -19.083333 -27.03057 -11.1361015 0.0000086
+yuksek-orta    -10.833333 -18.78057  -2.8861015 0.0054925
+

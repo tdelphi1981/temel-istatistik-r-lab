@@ -1,0 +1,9 @@
+         
+           AA  AG  GG Sum
+  hasta    56  89  55 200
+  kontrol  95  87  18 200
+  Sum     151 176  73 400
+         
+            AA   AG   GG
+  hasta   28.0 44.5 27.5
+  kontrol 47.5 43.5  9.0

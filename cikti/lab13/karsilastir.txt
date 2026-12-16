@@ -1,0 +1,7 @@
+Analysis of Variance Table
+
+Model 1: HEDEF ~ TF + metilasyon
+Model 2: HEDEF ~ TF + metilasyon + yas
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     42 12.195                           
+2     41 12.164  1   0.03036 0.1023 0.7507

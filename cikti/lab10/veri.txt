@@ -1,0 +1,10 @@
+  kuyu     doz canlilik
+1    1 kontrol     91.2
+2    2 kontrol    101.8
+3    3 kontrol     91.5
+4    4 kontrol     85.2
+5    5 kontrol     88.2
+6    6 kontrol     90.4
+
+kontrol   dusuk    orta  yuksek 
+      6       6       6       6 

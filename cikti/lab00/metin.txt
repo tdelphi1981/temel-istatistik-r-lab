@@ -1,0 +1,2 @@
+[1] "TP53"  "BRCA1" "MYC"  
+[1] "TP53 geni"  "BRCA1 geni" "MYC geni"  

@@ -1,0 +1,6 @@
+
+	Pearson's Chi-squared test
+
+data:  tablo
+X-squared = 22.121, df = 4, p-value = 0.0001896
+

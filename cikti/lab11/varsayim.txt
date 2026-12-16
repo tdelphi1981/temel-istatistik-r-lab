@@ -1,0 +1,12 @@
+
+	Shapiro-Wilk normality test
+
+data:  residuals(model)
+W = 0.96654, p-value = 0.3388
+
+
+	Bartlett test of homogeneity of variances
+
+data:  kok_uzunlugu by interaction(genotip, tuz)
+Bartlett's K-squared = 2.0253, df = 8, p-value = 0.9802
+

@@ -1,0 +1,15 @@
+        KO         WT 
+17.8836364  0.2669643 
+[1] 1.094916e-05
+
+	Welch Two Sample t-test
+
+data:  agirlik by genotip
+t = 3.5756, df = 10.408, p-value = 0.004741
+alternative hypothesis: true difference in means between group KO and group WT is not equal to 0
+95 percent confidence interval:
+ 1.750850 7.460514
+sample estimates:
+mean in group KO mean in group WT 
+        29.11818         24.51250 
+
